@@ -1,6 +1,6 @@
 cask "slumber" do
-  version "1.2.0"
-  sha256 "2c32f87d8c37c0a788508a97e869546010da27034c5952573423cb3bcfb019b8"
+  version "1.3.0"
+  sha256 "77d5ccd942d01613202b4e2014d066b907d7920d46c1f10dc55116314ffd357f"
 
   url "https://github.com/111wad/slumber/releases/download/v#{version}/Slumber-#{version}.dmg"
   name "Slumber"
