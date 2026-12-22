@@ -1,6 +1,6 @@
 cask "watchthreader" do
-  version "0.3.0"
-  sha256 "58022e949c238d9133d0d3c878b6f1951a24c3abffd38bac972a72f8301ce6c1"
+  version "1.0.0"
+  sha256 "7e83ff21ee99dcb261110c003d7062cf7e4232b2d2c3a12a3e8b3178eec3e810"
 
   url "https://github.com/111wad/WatchThreader/releases/download/v#{version}/WatchThreader-#{version}.dmg"
   name "WatchThreader"
@@ -12,6 +12,7 @@ cask "watchthreader" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
