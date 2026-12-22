@@ -1,6 +1,6 @@
 cask "watchthreader" do
-  version "1.0.0"
-  sha256 "7e83ff21ee99dcb261110c003d7062cf7e4232b2d2c3a12a3e8b3178eec3e810"
+  version "1.0.1"
+  sha256 "76f6f9f00102c8749fd9264c35755eab0e29c4ee8d6e9e7e523c66f41f968d2b"
 
   url "https://github.com/111wad/WatchThreader/releases/download/v#{version}/WatchThreader-#{version}.dmg"
   name "WatchThreader"
